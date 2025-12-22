@@ -1,57 +1,67 @@
-[![MasterHead](https://t4.ftcdn.net/jpg/02/78/37/47/360_F_278374738_ypRn0utOVnebuhmpSrDiwkzFsdqEm0aa.jpg)](https://github.com/raselcsedev)
+[![MasterHead](https://t4.ftcdn.net/jpg/02/78/37/47/360_F_278374738_ypRn0utOVnebuhmpSrDiwkzFsdqEm0aa.jpg)](https://github.com/sktanvircse)
+
 <h1 align="center">Hi 👋, I'm Sheikh Tanvir</h1>
-<h3 align="center">A Passionate Frontend Web Developer from Bangladesh</h3>
+<h3 align="center">Front-End Developer | React • Next.js • Angular • TypeScript</h3>
+<h4 align="center">Building scalable, user-focused web & mobile apps 🚀</h4>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=sktanvircse&label=Profile%20views&color=0e75b6&style=flat" alt="sktanvircse" /> </p>
-
-
-
-
-- 🔭 I’m currently working as a **Frontend Developer @ Digital Intelligence System Ltd**
- 
-- 🌱 I’m currently learning ... **TypeScript, Next JS, SQL, MySQL**
-  
-<!-- - 👯 I’m looking to collaborate on ... -->
-  
-<!-- - 🤔 I’m looking for help with ... -->
-  
-- 💬 Ask me about **HTML ,CSS, Bootstrap, Tailwind CSS, SASS, JavaScript, jQuery, Angular JS, React JS, Node JS, Express JS, React Hook Query, Formik Validation, RC-table, Tanstack-table, AG Grid, Mongo DB, C, C++**
- 
-- 📫 How to reach me: **sktanvirbd25@gmail.com**
-  
-<!-- - 😄 Pronouns: ... -->
-  
-<!-- - ⚡ Fun fact: ... -->
-
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/sktanvirdev/" target="_blank" rel="noopener noreferrer">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="md. rasel" height="30" width="40" />
-</a>
-<a href="https://www.facebook.com/sk.tanvir.9822/" target="_blank" rel="noopener noreferrer">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="rasel rezwan" height="30" width="40" />
-</a>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=sktanvircse&label=Profile%20Views&color=0e75b6&style=flat" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
- <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a>
- <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a>
- <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a>
- <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a>
- <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> 
- <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a>
- <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> 
- <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> 
- <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> 
- <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a>
- <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a>
- <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/></a>
-</p> 
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=sktanvircse&show_icons=true&locale=en&layout=compact" alt="sktanvircse" /></p>
+### 👨‍💻 About Me
+- 🔭 Front-End Developer at **Digital Intelligence System Ltd**
+- 🌱 Currently learning **Advanced TypeScript, Next.js, SQL & MySQL**
+- 🎓 CSE Student @ **BUBT**
+- 💬 Ask me about **Frontend Architecture, UI Performance & Modern JS Frameworks**
+- 📫 Reach me at **sktanvirbd25@gmail.com**
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=sktanvircse&show_icons=true&locale=en" alt="sktanvircse" /></p>
+---
 
-<!--<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=sktanvircse&" alt="sktanvircse" /></p>-->
+### 🤝 Connect With Me
+<p align="left">
+  <a href="https://www.linkedin.com/in/sktanvirdev/" target="_blank">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" width="35" />
+  </a>
+  <a href="https://www.facebook.com/sk.tanvir.9822/" target="_blank">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" width="35" />
+  </a>
+</p>
+
+---
+
+### 🛠️ Tech Stack
+
+#### Frontend
+<p>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original.svg" width="40"/>
+  <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" width="40"/>
+  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" width="40"/>
+</p>
+
+#### Backend & Tools
+<p>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="40"/>
+  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="40"/>
+  <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" width="40"/>
+</p>
+
+---
+
+### 📊 GitHub Stats
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=sktanvircse&show_icons=true&theme=default" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sktanvircse&layout=compact" height="170"/>
+</p>
+
+---
+
+⭐ *Always learning. Always building. Always improving.*
