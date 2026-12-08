@@ -88,7 +88,7 @@ I enjoy developing scalable applications, designing reusable components, buildin
 
 **Tech:** Next.js, React Native, TypeScript, Node.js, Express.js, Prisma, MySQL, Socket.IO, Docker.
 
-### 📊 Mini ERP System
+### 📊 ERP System (Partial)
 
 **Enterprise Resource Planning Application**
 
@@ -109,10 +109,17 @@ I enjoy developing scalable applications, designing reusable components, buildin
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sktanvircse&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sktanvircse&layout=compact&theme=tokyonight&hide_border=true" />
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=sktanvircse&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"
+    height="180"
+    alt="GitHub Statistics"
+  />
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=sktanvircse&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
+    height="180"
+    alt="Top Languages"
+  />
 </p>
-
 <p align="center">
   <img width="90%" src="https://streak-stats.demolab.com?user=sktanvircse&theme=tokyonight&hide_border=true" />
 </p>
